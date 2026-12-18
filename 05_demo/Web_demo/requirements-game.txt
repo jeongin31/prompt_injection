@@ -1,0 +1,6 @@
+# 관객 게임 공유판(game_app.py)만 돌릴 때: python -m pip install -r requirements-game.txt
+# (torch·Ollama·scikit-learn 필요 없음. streamlit.app 배포도 이것만 씀)
+streamlit==1.67.0
+pandas
+gspread>=6.0
+google-auth>=2.0

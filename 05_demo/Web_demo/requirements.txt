@@ -1,0 +1,13 @@
+streamlit==1.67.0
+pandas
+numpy
+altair
+requests
+scikit-learn>=1.6.1   # R5 계열 분류기(.joblib)는 1.6.1로 저장됨. 1.9.1로 불러도 공격문 1,296개 결과가 똑같음(11/24 확인).
+                      # 1.6.1은 파이썬 3.14용 윈도우 설치 파일이 없어서 고정을 풂 (버전 경고 문구는 무시해도 됨)
+scipy
+joblib
+pyarrow
+# 진짜 입력 필터는 requirements-filter.txt (+ torch). 관객 게임만 돌릴 때는 requirements-game.txt
+gspread>=6.0
+google-auth>=2.0

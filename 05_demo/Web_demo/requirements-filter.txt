@@ -1,0 +1,4 @@
+transformers>=4.40
+sentencepiece
+protobuf
+# torch 는 시작 스크립트가 따로 설치 (CPU판: pip install torch --index-url https://download.pytorch.org/whl/cpu)
