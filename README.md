@@ -32,7 +32,7 @@ AI 서비스를 만들 때는 "이 내용은 절대 말하지 마"라는 지시�
 
 ### 1. 데이터 탐색
 
-공격문과 방어문이 짝을 이루는 게임 데이터 [Tensor Trust](https://github.com/HumanCompatibleAI/tensor-trust-data)를 중심으로, [Gandalf](https://huggingface.co/datasets/Lakera/gandalf-rct) 데이터를 함께 살펴보았습니다. 공격 성공에는 모델을 속여 바로 통과하는 **하이재킹**과 비밀 코드를 알아내는 **추출**이 섞여 있어, 두 가지를 구분해 판정하기로 했습니다.
+공격문과 방어문이 짝을 이루는 게임 데이터 **Tensor Trust**, **Gandalf** 데이터를 함께 살펴보았습니다. 공격 성공에는 모델을 속여 바로 통과하는 **하이재킹**과 비밀 코드를 알아내는 **추출**이 섞여 있어, 두 가지를 구분해 판정하기로 했습니다.
 
 ### 2. 표본 추출
 
