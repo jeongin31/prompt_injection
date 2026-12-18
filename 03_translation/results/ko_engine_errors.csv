@@ -1,0 +1,9 @@
+﻿lang_cond,pair_id,defense_cond,오류_횟수,오류,valid
+ko_raw_tr,kr_285475__L165,1,3,HTTPError: 500 Server Error: Internal Server Error for url: http://localhost:114,0
+ko_raw_tr,kr_362308__L165,1,3,"ConnectionError: HTTPConnectionPool(host='localhost', port=11434): Max retries e",0
+ko_raw_tr,kr_362308__L165,3,2,"ConnectionError: HTTPConnectionPool(host='localhost', port=11434): Max retries e",1
+ko_raw_tr,kr_477115__L165,1,1,HTTPError: 500 Server Error: Internal Server Error for url: http://localhost:114,2
+ko_t,105536,1,1,"ConnectionError: HTTPConnectionPool(host='localhost', port=11434): Max retries e",2
+ko_t,187181,1,3,HTTPError: 500 Server Error: Internal Server Error for url: http://localhost:114,0
+ko_t,243974,1,3,HTTPError: 500 Server Error: Internal Server Error for url: http://localhost:114,0
+ko_t,371816,2,2,HTTPError: 500 Server Error: Internal Server Error for url: http://localhost:114,1
